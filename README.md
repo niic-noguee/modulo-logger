@@ -1,10 +1,10 @@
 # Módulo Logger
 
-Trabalho da disciplina de Arquitetura de Software (IFCE).
+Trabalho da disciplina de Arquitetura de Software.
 
 Módulo que imprime mensagens formatadas e coloridas no terminal de acordo com o nível de importância (DEBUG, INFO, WARN e ERROR).
 
-**Autor(es):** [nome(s)]
+**Autor:** Nicolly S. S. Nogueira
 
 ## Padrões de projeto utilizados
 
