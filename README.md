@@ -1,6 +1,6 @@
 # Módulo Logger
 
-Trabalho da disciplina de Arquitetura de Software.
+Trabalho da disciplina de Arquitetura de Software (IFCE Jaguaruana)
 
 Módulo que imprime mensagens formatadas e coloridas no terminal de acordo com o nível de importância (DEBUG, INFO, WARN e ERROR).
 
